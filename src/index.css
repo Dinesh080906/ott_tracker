@@ -1,13 +1,52 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+:root {
+  --bg: #0a0a0f;
+  --bg-card: #111118;
+  --bg-hover: #16161f;
+  --border: rgba(255,255,255,0.07);
+  --border-bright: rgba(255,255,255,0.15);
+  --text: #f0f0f5;
+  --text-muted: #6b6b80;
+  --text-sub: #9999aa;
+  --accent: #c084fc;
+  --accent-glow: rgba(192,132,252,0.15);
+
+  /* OTT Brand Colors */
+  --netflix: #E50914;
+  --netflix-glow: rgba(229,9,20,0.2);
+  --spotify: #1DB954;
+  --spotify-glow: rgba(29,185,84,0.2);
+  --prime: #00A8E1;
+  --prime-glow: rgba(0,168,225,0.2);
+  --disney: #113CCF;
+  --disney-glow: rgba(17,60,207,0.2);
+  --hotstar: #1F80E0;
+  --hotstar-glow: rgba(31,128,224,0.2);
+  --apple: #fc3c44;
+  --apple-glow: rgba(252,60,68,0.2);
+  --youtube: #FF0000;
+  --youtube-glow: rgba(255,0,0,0.2);
+  --hbo: #5822C4;
+  --hbo-glow: rgba(88,34,196,0.2);
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --transition: 0.22s cubic-bezier(0.4,0,0.2,1);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
+
+h1, h2, h3, h4 { font-family: 'Syne', sans-serif; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }

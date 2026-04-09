@@ -1,0 +1,210 @@
+.card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: hidden;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  cursor: default;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-bright);
+}
+
+/* ── Brand-specific glow bar & accent ── */
+.glowBar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.card.netflix { box-shadow: 0 0 0 1px var(--border); }
+.card.netflix:hover { box-shadow: 0 8px 32px var(--netflix-glow); border-color: rgba(229,9,20,0.3); }
+.card.netflix .glowBar { background: var(--netflix); }
+.card.netflix .logoWrap { background: var(--netflix-glow); }
+.card.netflix .planName { color: #ff6b6b; }
+
+.card.spotify { box-shadow: 0 0 0 1px var(--border); }
+.card.spotify:hover { box-shadow: 0 8px 32px var(--spotify-glow); border-color: rgba(29,185,84,0.3); }
+.card.spotify .glowBar { background: var(--spotify); }
+.card.spotify .logoWrap { background: var(--spotify-glow); }
+.card.spotify .planName { color: #69e88a; }
+
+.card.prime { box-shadow: 0 0 0 1px var(--border); }
+.card.prime:hover { box-shadow: 0 8px 32px var(--prime-glow); border-color: rgba(0,168,225,0.3); }
+.card.prime .glowBar { background: var(--prime); }
+.card.prime .logoWrap { background: var(--prime-glow); }
+.card.prime .planName { color: #6ad4f5; }
+
+.card.disney { box-shadow: 0 0 0 1px var(--border); }
+.card.disney:hover { box-shadow: 0 8px 32px var(--disney-glow); border-color: rgba(17,60,207,0.3); }
+.card.disney .glowBar { background: linear-gradient(90deg, #113CCF, #5C9DFF); }
+.card.disney .logoWrap { background: var(--disney-glow); }
+.card.disney .planName { color: #7ea8ff; }
+
+.card.hotstar { box-shadow: 0 0 0 1px var(--border); }
+.card.hotstar:hover { box-shadow: 0 8px 32px var(--hotstar-glow); border-color: rgba(31,128,224,0.3); }
+.card.hotstar .glowBar { background: linear-gradient(90deg, #1F80E0, #00C8FF); }
+.card.hotstar .logoWrap { background: var(--hotstar-glow); }
+.card.hotstar .planName { color: #5bbfff; }
+
+.card.apple { box-shadow: 0 0 0 1px var(--border); }
+.card.apple:hover { box-shadow: 0 8px 32px var(--apple-glow); border-color: rgba(252,60,68,0.3); }
+.card.apple .glowBar { background: linear-gradient(90deg, #fc3c44, #ff8a80); }
+.card.apple .logoWrap { background: var(--apple-glow); }
+.card.apple .planName { color: #ff8a80; }
+
+.card.youtube { box-shadow: 0 0 0 1px var(--border); }
+.card.youtube:hover { box-shadow: 0 8px 32px var(--youtube-glow); border-color: rgba(255,0,0,0.3); }
+.card.youtube .glowBar { background: var(--youtube); }
+.card.youtube .logoWrap { background: var(--youtube-glow); }
+.card.youtube .planName { color: #ff6b6b; }
+
+.card.hbo { box-shadow: 0 0 0 1px var(--border); }
+.card.hbo:hover { box-shadow: 0 8px 32px var(--hbo-glow); border-color: rgba(88,34,196,0.3); }
+.card.hbo .glowBar { background: var(--hbo); }
+.card.hbo .logoWrap { background: var(--hbo-glow); }
+.card.hbo .planName { color: #b38bff; }
+
+/* Default brand */
+.card.other:hover { box-shadow: 0 8px 32px var(--accent-glow); border-color: rgba(192,132,252,0.3); }
+.card.other .glowBar { background: var(--accent); }
+.card.other .logoWrap { background: var(--accent-glow); }
+.card.other .planName { color: var(--accent); }
+
+/* ── Inner elements ── */
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.logoWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition);
+}
+
+.logoEmoji {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.removeBtn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.3rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: all var(--transition);
+}
+.removeBtn:hover {
+  color: #ff6b6b;
+  background: rgba(255,107,107,0.1);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.planName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.category {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.costRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.costMain {
+  display: flex;
+  align-items: baseline;
+  gap: 1px;
+}
+
+.currency {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+  font-weight: 500;
+  font-family: 'Syne', sans-serif;
+}
+
+.amount {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.03em;
+}
+
+.cycle {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-left: 3px;
+}
+
+.monthlyNote {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: var(--bg-hover);
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+.footer {
+  margin-top: 2px;
+}
+
+.expiryBadge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.75rem;
+  color: var(--text-sub);
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.expiryBadge.soon {
+  color: #fbbf24;
+  background: rgba(251,191,36,0.08);
+  border-color: rgba(251,191,36,0.25);
+}
+
+.expiryBadge.expired {
+  color: #f87171;
+  background: rgba(248,113,113,0.08);
+  border-color: rgba(248,113,113,0.25);
+}
