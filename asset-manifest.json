@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ott_tracker/static/css/main.834e7d89.css",
+    "main.js": "/ott_tracker/static/js/main.03e7f358.js",
+    "index.html": "/ott_tracker/index.html",
+    "main.834e7d89.css.map": "/ott_tracker/static/css/main.834e7d89.css.map",
+    "main.03e7f358.js.map": "/ott_tracker/static/js/main.03e7f358.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.834e7d89.css",
+    "static/js/main.03e7f358.js"
+  ]
+}
